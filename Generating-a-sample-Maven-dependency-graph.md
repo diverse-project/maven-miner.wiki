@@ -26,7 +26,7 @@ user@ubuntu$ git clone https://github.com/diverse-project/maven-miner.git $MAVEN
 ```
 From now on, $MAVEN_MINER refers to the absolute path where maven-miner repository is cloned
 ## Downloading the sample artifacts' info file
-In order to make your journey exploring the maven-miner tool pleasant, we provide you with a file containing 10k randomly picked coordinates available [here](https://link/to/artifacts/info/).
+In order to make your journey exploring the maven-miner tool pleasant, we provide you with a file containing 10k randomly picked coordinates available [here](https://www.dropbox.com/s/fr5ebvv32xaa29p/artifactsInfo-10K?dl=0).
 Download the file and put it a location of your choice. 
 From now on, $FILE_PATH refers to the absolute path of the artifacts file.
 
@@ -52,7 +52,7 @@ Let **$NEO4J_DUMP** the location where you wish the graph data to be persisted.
 You can launch the script as follows:
 
 ```
-user@ubuntu$MAVEN_MINER$ ./run-wiki.sh --neo4j_dump $NEO4J_DUMP --n-consumer N
+user@ubuntu$MAVEN_MINER$ ./run-wiki.sh --neo4j_dump $NEO4J_DUMP --n-consumer N --from-file $FILE_PATH
 ```
 
 In order to follow the execution progress you can access the RabbitMQ broker interface at [http://localhost:15672(http://localhost:15672).
