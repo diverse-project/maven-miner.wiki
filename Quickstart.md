@@ -7,5 +7,4 @@ In order to get your hands on, we provide you with a set toy example, in a form 
 This wiki is organized in two part: 
 
 1. [Generating graph dataset sample](https://github.com/diverse-project/maven-miner/wiki/Generating-a-sample-Maven-dependency-graph)
-2. Exploiting the data and running simple queries
-
+2. [Exploiting the data and running simple queries](https://github.com/diverse-project/maven-miner/wiki/Exploiting-the-data-and-running-simple-queries)
