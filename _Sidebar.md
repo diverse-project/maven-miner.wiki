@@ -1,5 +1,5 @@
 # Home
 
-[Tutorial 1: [Generating a sample Maven dependency graph]]
+[[Generating a sample Maven dependency graph]]
 
-[Tutorial 2: [Exploiting the data and running simple queries]]
+[[Exploiting the data and running simple queries]]
