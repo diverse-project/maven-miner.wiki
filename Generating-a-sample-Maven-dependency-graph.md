@@ -57,7 +57,8 @@ user@ubuntu$MAVEN_MINER$ ./run-wiki.sh --neo4j_dump $NEO4J_DUMP --n-consumer N -
 
 In order to follow the execution progress you can access the RabbitMQ broker interface at [http://localhost:15672](http://localhost:15672).
 The username is *user* and password is *user*. 
-The neo4j server is accessible at [http://localhost:7474](http://localhost:7474).
+
+The neo4j server is passwordless and accessible at [http://localhost:7474](http://localhost:7474).
 
 In the next tutorial we will present the schema of graph data and show some simple query examples.
 
