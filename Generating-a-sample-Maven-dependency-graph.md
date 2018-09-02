@@ -55,7 +55,7 @@ You can launch the script as follows:
 user@ubuntu$MAVEN_MINER$ ./run-wiki.sh --neo4j_dump $NEO4J_DUMP --n-consumer N --from-file $FILE_PATH
 ```
 
-In order to follow the execution progress you can access the RabbitMQ broker interface at [http://localhost:15672(http://localhost:15672).
+In order to follow the execution progress you can access the RabbitMQ broker interface at [http://localhost:15672](http://localhost:15672).
 The username is *user* and password is *user*. 
 The neo4j server is accessible at [http://localhost:7474](http://localhost:7474).
 
