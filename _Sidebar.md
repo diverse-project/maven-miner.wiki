@@ -1,4 +1,6 @@
 # Home
+
+## [[Availability]]
 [[Quickstart]]
 
 ## Tutorial 1
