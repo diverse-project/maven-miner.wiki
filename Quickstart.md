@@ -1,16 +1,12 @@
 Welcome to the maven-miner wiki!
 
-Maven miner is a set of java tools aiming at, programmatically, resolving all Maven dependencies hosted in the Maven central repository, then, storing them into a graph database.
-
-In order to get your hands on, we provide you with a set toy example, in a form of a maven dependency graph sample with more than 30k artifacts. The objective of this wiki is to give you a flavor of how this tool and dataset can be exploited. 
-
-## Schema
-We rely on a simple schema to represent the maven dependency graph. Artifacts are represented using neo4j nodes. Every node holds common information about Maven artifacts, namely, the *groupId*, *artifactId*, *version*, *packaging*, and *last_modified*, which refers to the artifact deployment date. In addition, to be able to identify nodes uniquely, we use the property *coordinates* (groupId:artifact:version). Finally, *exception* nodes capture all the raised exceptions while resolving a given artifact. The relationship type "**RAISES**" had a property *count*, to indicate how many times an exception was raised. The "**NEXT**" relationship id used to refer to next version. Note this relationship is resolved only on the standalone version.
-
-![alt text](https://github.com/diverse-project/maven-miner/blob/master/images/schema.png)
+We  introduce  Maven  miner,  a  ready  to  deploy set  of  tools  enabling  the  collection  of  a  given  snapshot  of Maven Central and storing it into a graph database. To make querying the dataset more efficient and user-friendly, we also present  Maven-graph  procedures,  a  collection  of  procedures implementing  common  queries  such  as  artifacts  retrieval  in time or per version-range, and many other features. We provid ea custom Neo4j Docker image shipping the entire dataset, together  with  the  procedures  plugin.
 
 
-This wiki is organized in two part: 
+# Contents
 
-1. [Generating graph dataset sample](https://github.com/diverse-project/maven-miner/wiki/Generating-a-sample-Maven-dependency-graph)
-2. [Exploiting the data and running simple queries](https://github.com/diverse-project/maven-miner/wiki/Exploiting-the-data-and-running-simple-queries)
+This wiki is organized in as follows:
+1. [Availability](https://github.com/diverse-project/maven-miner/wiki/Availability)
+2. [Generating graph dataset sample](https://github.com/diverse-project/maven-miner/wiki/Generating-a-sample-Maven-dependency-graph)
+3. [Exploiting the data and running simple queries](https://github.com/diverse-project/maven-miner/wiki/Exploiting-the-data-and-running-simple-queries)
+4. [Maven graph procedures](https://github.com/diverse-project/maven-miner/wiki/Maven-Miner-Procedures)
