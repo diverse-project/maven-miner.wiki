@@ -1,7 +1,9 @@
 # Home
-
-## [[Availability]]
 [[Quickstart]]
+
+## Availability
+
+[[Availability]]
 
 ## Tutorial 1
 
@@ -10,3 +12,7 @@
 ## Tutorial 2
 
 [[Exploiting the data and running simple queries]]
+
+## Maven miner procedures
+
+[[Maven Miner Procedures]]
