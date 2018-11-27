@@ -1,5 +1,3 @@
-# Home
-[[Quickstart]]
 
 ## Availability
 
