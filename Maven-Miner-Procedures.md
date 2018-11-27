@@ -43,11 +43,17 @@ topic:
 |procedure|maven.miner.time.during|"maven.miner.version.between('g:a', 'version-low', 'version-high'[, inclusive=true]?) - Retrieving all artifacts with version belong to the provided range"|
 |procedure|maven.miner.time.group.between|"maven.miner.time.group.between('groupName','start (YYYY-MM-DD)'[,end = '9999-12-31']?) - Retrieving all artifacts  of the given groupName during a period of time. This period is characterized using the the date values in the form YYYY-MM-DD"|
 |procedure|maven.miner.time.group.during|"maven.miner.time.group.during('g', year[, month=0]?) - Retrieving all artifacts during a period of time. This period is characterized using the the Long values, year and month"|
-|procedure|maven.miner.time.release.all|maven.miner.time.release.all- Retrieving all the duration between releases |
-|procedure|maven.miner.time.release.average|maven.miner.time.release.average('group:artifact') - The average release time between two successive versions of a given library ('group:artifact') in DAYS|
-|procedure|maven.miner.time.release.max|maven.miner.time.release.average('group:artifact') - The maximum release time between two successive versions of a given library ('group:artifact') in DAYS|
-|procedure|maven.miner.time.release.median|maven.miner.time.release.median('group:artifact') - The median release time between two successive versions of a given library ('group:artifact') in DAYS|
-|procedure|maven.miner.time.release.min|maven.miner.time.release.min('group:artifact') - The minimum release time between two successive versions of a given library ('group:artifact') in DAYS|
+
+## Upgrades and releases
+
+|﻿type|name|description|
+|----|----|-----------|
+|procedure|maven.miner.upgrade.all|maven.miner.upgrade.all - All the durations between upgrades for all libraries with more than one upgrade|
+|procedure|maven.miner.upgrade.group|maven.miner.upgrade.group- Retrieving all the duration between releases 
+|procedure|maven.miner.upgrade.group.average|maven.miner.upgrade.group.average('group:artifact') - The average release time between two successive versions of a given library ('group:artifact') in DAYS|
+|procedure|maven.miner.upgrade.group.max|maven.miner.upgrade.group.average('group:artifact') - The maximum release time between two successive versions of a given library ('group:artifact') in DAYS|
+|procedure|maven.miner.upgrade.group.median|maven.miner.upgrade.group.median('group:artifact') - The median release time between two successive versions of a given library ('group:artifact') in DAYS|
+|procedure|maven.miner.upgrade.group.min|maven.miner.upgrade.group.min('group:artifact') - The minimum release time between two successive versions of a given library ('group:artifact') in DAYS|
 
 ## Versioning
 
