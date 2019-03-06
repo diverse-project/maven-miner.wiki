@@ -4,7 +4,7 @@ A dependency graph of the Maven Central (snapshot September 6, 2018) is publicly
 # Content
 To your convenience, the dataset comes in 3 different formats, CSV, raw Neo4j database, and a ready to use docker image. The corresponding format is indicated in the name of the file.
 # Usage
-Users may choose among one of the proposed formats to suiting their convenience. While the CSV format can be used in different data analysis environments (e.g. R or Python), the remaining two formats are intended for use in a Neo4j environment. Below we show some usage examples.
+Users may choose among one of the proposed formats to suit their convenience. While the CSV format can be used in different data analysis environments (e.g. R or Python), the remaining two formats are intended for use in a Neo4j environment. Below we show some usage examples.
 
 ## Maven-data.csv
 
