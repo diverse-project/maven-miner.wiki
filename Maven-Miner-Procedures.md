@@ -44,7 +44,7 @@ topic:
 |procedure|maven.miner.time.group.between|"maven.miner.time.group.between('groupName','start (YYYY-MM-DD)'[,end = '9999-12-31']?) - Retrieving all artifacts  of the given groupName during a period of time. This period is characterized using the the date values in the form YYYY-MM-DD"|
 |procedure|maven.miner.time.group.during|"maven.miner.time.group.during('g', year[, month=0]?) - Retrieving all artifacts during a period of time. This period is characterized using the the Long values, year and month"|
 
-## Upgrades and releases
+## Upgrades and releases
 
 |﻿type|name|description|
 |----|----|-----------|
@@ -55,7 +55,7 @@ topic:
 |procedure|maven.miner.upgrade.group.median|maven.miner.upgrade.group.median('group:artifact') - The median release time between two successive versions of a given library ('group:artifact') in DAYS|
 |procedure|maven.miner.upgrade.group.min|maven.miner.upgrade.group.min('group:artifact') - The minimum release time between two successive versions of a given library ('group:artifact') in DAYS|
 
-## Versioning
+## Versioning
 
 |﻿type|name|description|
 |----|----|-----------|
@@ -66,7 +66,7 @@ topic:
 |function|maven.miner.version.isLowerOrEqual|"maven.miner.version.isGreater(Node n, 'v') - returns true if the the version of a node 'n' is lower of equal than the provided version value"|
 
 
-# Syntactic co-similarity
+## Syntactic co-similarity
 
 |﻿type|name|description|
 |----|----|-----------|
